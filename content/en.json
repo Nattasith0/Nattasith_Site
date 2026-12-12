@@ -1,0 +1,704 @@
+{
+ "_note": "Single source of text for the site (English). [TODO] = waiting for the owner.",
+ "nav": [
+  "Home",
+  "About",
+  "Projects",
+  "Skills",
+  "Contact"
+ ],
+ "hero": {
+  "label": "Third-year Software Engineering student",
+  "name": "Nattasith Manochai",
+  "thaiName": "ณัฐสิทธิ์ มะโนชัย",
+  "intro": "I'm a Software Engineering student who likes designing UI for games and apps.",
+  "viewProjects": "View projects",
+  "resume": "Download resume (PDF)"
+ },
+ "about": {
+  "title": "About me",
+  "bio": "Third-year Software Engineering student interested in UI/UX design for games and apps. I have designed app screens in Figma for my projects, and I enjoy thinking about how users move from page to page. I want to learn more about game UI design from a real game team.",
+  "info": {
+   "Name": "Nattasith Manochai · ณัฐสิทธิ์ มะโนชัย",
+   "City": "Chiang Mai",
+   "Email": "nattasithgun@gmail.com",
+   "GitHub": "github.com/Nattasith0"
+  },
+  "infoTitle": "Basic info",
+  "looking": {
+   "title": "What I'm looking for",
+   "heading": "Internship / co-op",
+   "text": "June 2027 – March 2028. I want to work on UI/UX design for games and apps, and learn from a real team."
+  },
+  "education": {
+   "title": "Education",
+   "degree": "B.Eng. Software Engineering",
+   "university": "Rajamangala University of Technology Lanna (RMUTL), Chiang Mai",
+   "years": "2024 – 2028 (Expected), GPA 3.06/4.00"
+  },
+  "certificates": {
+   "title": "Certificates",
+   "items": [
+    {
+     "name": "Fortinet NSE 2 – Network Security Expert Level 2",
+     "date": "14 Aug 2026"
+    },
+    {
+     "name": "IC3 Digital Literacy Certification – GS6, Level 1",
+     "date": "23 Jan 2026"
+    }
+   ]
+  },
+  "eyebrow": "About me",
+  "quote": "I enjoy thinking about how users move from page to page",
+  "bioTitle": "My bio",
+  "teamCount": "3",
+  "teamLabel": "Team projects"
+ },
+ "projects": {
+  "title": "Projects",
+  "readCaseStudy": "View project details",
+  "statusInProgress": "In progress",
+  "moreOnGithub": "More school projects are on GitHub.",
+  "seeAll": "See all projects",
+  "seeAllUrl": "https://github.com/Nattasith0?tab=repositories",
+  "items": [
+   {
+    "id": "mechaar",
+    "title": "MechaAR",
+    "summary": "An AR app for learning about 8 pieces of engineering equipment.",
+    "role": "Team of 2. I designed the main screens and user flow. I built some parts in Unity with AI help.",
+    "tools": [
+     "Unity",
+     "C#",
+     "AR Foundation",
+     "ARCore"
+    ],
+    "github": "https://github.com/Nattasith0/MechaAR",
+    "images": [
+     {
+      "src": "projects/mechaar/01-home.jpg",
+      "alt": "MechaAR home screen"
+     },
+     {
+      "src": "projects/mechaar/02-equipment-library.jpg",
+      "alt": "MechaAR equipment library screen"
+     },
+     {
+      "src": "projects/mechaar/06-ar-scan.jpg",
+      "alt": "MechaAR AR scan screen"
+     }
+    ],
+    "figma": null,
+    "kind": "phone"
+   },
+   {
+    "id": "p32",
+    "title": "P32",
+    "status": "inProgress",
+    "summary": "A system for student projects and digital portfolios.",
+    "role": "Team of 2. I designed the screens and built the database, UI and API with AI help. I also wrote the tests with AI help. My teammate did the documents.",
+    "tools": [
+     "Next.js",
+     "React",
+     "Node.js",
+     "Express",
+     "PostgreSQL"
+    ],
+    "github": "https://github.com/Nattasith0/p32-project-portfolio",
+    "images": [
+     {
+      "src": "projects/p32/01-my-work.png",
+      "alt": "P32 \"My work\" screen"
+     },
+     {
+      "src": "projects/p32/02-submit-report.png",
+      "alt": "P32 \"Submit report\" screen"
+     }
+    ],
+    "figma": "https://www.figma.com/design/P6WmZTJxJn9riLSIUp0Nhy/P32-UI---%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99?node-id=0-1",
+    "kind": "web"
+   },
+   {
+    "id": "se-nav",
+    "title": "SE-NAV",
+    "summary": "An Android navigation app with walking and driving modes.",
+    "role": "Team of 2. I designed the features and backend API, then built them with AI help.",
+    "tools": [
+     "Flutter",
+     "Dart",
+     "Python",
+     "Flask",
+     "Google Maps",
+     "Firebase"
+    ],
+    "github": "https://github.com/Nattasith0/SE-NAV",
+    "images": [
+     {
+      "src": "projects/se-nav/01-home.jpg",
+      "alt": "SE-NAV home screen"
+     },
+     {
+      "src": "projects/se-nav/02-search-map.jpg",
+      "alt": "SE-NAV search screen (map hidden)"
+     },
+     {
+      "src": "projects/se-nav/03-turn-by-turn-a.jpg",
+      "alt": "SE-NAV turn-by-turn screen (map hidden)"
+     }
+    ],
+    "figma": null,
+    "kind": "phone"
+   },
+   {
+    "id": "agent-wallboard",
+    "title": "Agent Wallboard",
+    "summary": "A dashboard to see agent status and send messages to agents.",
+    "role": "Team project. We designed the screens in Figma together and changed the UI of the Agent app.",
+    "tools": [
+     "Figma"
+    ],
+    "github": "https://github.com/Oscro5017/agent-wallboard-system",
+    "images": [
+     {
+      "src": "projects/agent-wallboard/01-supervisor-dashboard.png",
+      "alt": "Agent Wallboard supervisor dashboard showing agent status cards and a send message panel"
+     }
+    ],
+    "figma": "https://www.figma.com/design/HlquR3w5HMIPURAkCDqsVh/Agent-wall-board-system?node-id=0-1",
+    "kind": "web"
+   }
+  ]
+ },
+ "skills": {
+  "title": "Skills",
+  "groups": [
+   {
+    "name": "Design",
+    "items": [
+     "Figma",
+     "Screen design",
+     "User flow"
+    ]
+   },
+   {
+    "name": "Programming",
+    "items": [
+     "JavaScript",
+     "Python",
+     "SQL"
+    ]
+   },
+   {
+    "name": "Game Engine",
+    "items": [
+     "Unity",
+     "AR Foundation",
+     "ARCore"
+    ]
+   },
+   {
+    "name": "Tools",
+    "items": [
+     "GitHub",
+     "Trello",
+     "VS Code",
+     "ChatGPT",
+     "Claude",
+     "Antigravity"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "sub": "Interested in an intern? Send me an email.",
+  "internship": "Looking for an internship: Jun 2027 – Mar 2028",
+  "emailLabel": "Email",
+  "email": "nattasithgun@gmail.com",
+  "github": "https://github.com/Nattasith0",
+  "resumeFile": "resume/Nattasith-Manochai_Resume.pdf",
+  "resume": "Download resume (PDF)",
+  "linkedin": "https://www.linkedin.com/in/gun-nathasit-519492454/"
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "langName": "Language",
+  "menu": "Menu",
+  "back": "Back to projects",
+  "role": "Role",
+  "team": "Team",
+  "tools": "Tools",
+  "status": "Status",
+  "sections": [
+   "Problem",
+   "Design",
+   "How it was built",
+   "Result"
+  ],
+  "learned": "What I learned",
+  "next": "Next project: ",
+  "github": "View on GitHub",
+  "figma": "Open design in Figma",
+  "resumeSoon": "Resume PDF coming soon",
+  "emailAria": "Send an email to nattasithgun@gmail.com",
+  "githubAria": "Open GitHub profile github.com/Nattasith0",
+  "notFound": "Project not found.",
+  "allProjects": "All projects",
+  "caseStudyOf": "Project details",
+  "tl": "Team of 2",
+  "photoAlt": "Photo of Nattasith Manochai in student uniform",
+  "pageTitle": "Nattasith Manochai | Software Engineering student",
+  "pageDesc": "Portfolio of Nattasith Manochai, a third-year Software Engineering student who likes UI/UX design for games and apps.",
+  "seeAllAria": "GitHub",
+  "linkedinAria": "Open LinkedIn profile gun-nathasit-519492454"
+ },
+ "caseStudies": {
+  "se-nav": {
+   "meta": {
+    "role": "Features, backend API",
+    "team": "Team of 2",
+    "tools": "Flutter, Dart, Python, Flask, Google Maps, Firebase",
+    "status": "Completed"
+   },
+   "problem": [
+    [
+     "p",
+     "Going to a new place can be confusing, especially where many roads meet. Map apps show your position, but you still compare the map with the real road."
+    ],
+    [
+     "p",
+     "SE-NAV tries to make this easier on Android. You search for a place, choose walking or driving, and follow the route."
+    ]
+   ],
+   "design": [
+    [
+     "p",
+     "I designed two modes, so each screen fits the way people move."
+    ],
+    [
+     "cards",
+     [
+      [
+       "WALK",
+       "Camera view with a 2D arrow for the direction, and a small map in the corner."
+      ],
+      [
+       "DRIVE",
+       "Full-screen map with the next turn, the distance left and Thai voice."
+      ]
+     ],
+     2,
+     true
+    ],
+    [
+     "label",
+     "User flow"
+    ],
+    [
+     "flow",
+     [
+      "Home",
+      "Search place",
+      "Choose WALK or DRIVE",
+      "Route preview",
+      "Navigate",
+      "Arrived"
+     ]
+    ],
+    [
+     "p",
+     "The look is a dark navy theme. Cyan is for actions and the route. Red is for the destination pin."
+    ]
+   ],
+   "build": [
+    [
+     "p",
+     "The app is made in Flutter. The routes service checks each request, then asks Google for the route. I designed the features and the backend API, then built them with AI help."
+    ],
+    [
+     "cards",
+     [
+      [
+       "Flutter app",
+       "Screens, route progress and voice."
+      ],
+      [
+       "Android bridge",
+       "Place search with Places SDK."
+      ],
+      [
+       "Routes service",
+       "Checks the request and gets the route."
+      ]
+     ],
+     3
+    ],
+    [
+     "label",
+     "Problems we met and what we did"
+    ],
+    [
+     "cards",
+     [
+      [
+       "GPS jumped ahead",
+       "GPS is not exact, so the app sometimes changed the turn too early. We used the earlier progress and checked that you passed the turn."
+      ],
+      [
+       "Reroute stopped when the car stopped",
+       "Reroute waited for a new position. Now a timer tries again once, then shows a retry button."
+      ],
+      [
+       "0 m was not \"arrived\"",
+       "The distance rounds to 0 before you arrive. We split \"almost there\" from \"arrived\" and check the position twice."
+      ],
+      [
+       "Voice said things twice",
+       "Each turn is spoken once, and old voice stops after a new route."
+      ]
+     ],
+     2
+    ]
+   ],
+   "result": [
+    [
+     "lists",
+     [
+      [
+       "What works",
+       [
+        "Search a place and preview the route, distance and time",
+        "WALK: camera view, 2D arrow and mini map",
+        "DRIVE: map, turn instructions and Thai voice",
+        "Off-route check, reroute and arrival message"
+       ]
+      ],
+      [
+       "Limits",
+       [
+        "GPS can be off, so a turn message can be late",
+        "It needs the internet",
+        "Thai voice needs a Thai voice on the phone",
+        "Not tested on every phone"
+       ]
+      ]
+     ]
+    ],
+    [
+     "p",
+     "243 Flutter tests and 41 backend tests pass."
+    ]
+   ],
+   "learned": []
+  },
+  "mechaar": {
+   "meta": {
+    "role": "Screen layout, user flow",
+    "team": "Team of 2",
+    "tools": "Unity, C#, AR Foundation, ARCore",
+    "status": "Course project, version 1"
+   },
+   "problem": [
+    [
+     "p",
+     "MechaAR lets you explore equipment in more than flat 2D pictures: you can see the shape, understand the information and interact with it."
+    ],
+    [
+     "p",
+     "The app shows a 3D model with its details in the same place. You can rotate it, zoom in, or view it in AR."
+    ]
+   ],
+   "design": [
+    [
+     "p",
+     "I laid out the main screens and planned two paths for the user: exploring equipment, and the AR scanner."
+    ],
+    [
+     "label",
+     "User flow: explore"
+    ],
+    [
+     "flow",
+     [
+      "Home",
+      "Equipment library",
+      "Search or filter",
+      "Detail",
+      "3D viewer"
+     ]
+    ],
+    [
+     "label",
+     "User flow: AR scanner"
+    ],
+    [
+     "flow",
+     [
+      "Home",
+      "Camera permission",
+      "Image target",
+      "AR model"
+     ]
+    ],
+    [
+     "p",
+     "Home also links to Tutorial and About. The colors are cream, dark forest green, sage and muted lime."
+    ]
+   ],
+   "build": [
+    [
+     "p",
+     "The app is made in Unity with C#. I built some parts with AI help."
+    ],
+    [
+     "cards",
+     [
+      [
+       "Equipment data",
+       "EquipmentData links each piece of equipment to its model."
+      ],
+      [
+       "3D viewer",
+       "Model prefabs that you can rotate, zoom and reset."
+      ],
+      [
+       "AR scanner",
+       "AR Foundation and ARCore find an image target and show the matching model."
+      ]
+     ],
+     3
+    ],
+    [
+     "p",
+     "The 3D viewer and the AR scanner are two separate paths. The app is made for Android and uses TextMeshPro for text."
+    ],
+    [
+     "label",
+     "Problems we met and what we did"
+    ],
+    [
+     "cards",
+     [
+      [
+       "Finding equipment was slow",
+       "We added Search and Filter."
+      ],
+      [
+       "The way into AR was not clear",
+       "We made a separate entry for the AR scanner."
+      ],
+      [
+       "The 3D model was hard to explore at first",
+       "We added a reset view button and rotate and zoom controls."
+      ],
+      [
+       "Data and models were hard to link",
+       "We organized them through EquipmentData."
+      ]
+     ],
+     2
+    ]
+   ],
+   "result": [
+    [
+     "p",
+     "The 8 pieces of equipment: Arduino Uno, DC Motor, ESP32 DevKit, L298N motor driver, Ultrasonic HC-SR04, Servo Motor SG90, DHT11 sensor and Stepper Motor."
+    ],
+    [
+     "lists",
+     [
+      [
+       "What works",
+       [
+        "Equipment library with search, filter and a detail page",
+        "3D viewer: rotate, zoom and reset",
+        "AR scanner: finds an image target and shows the model",
+        "Tutorial and About pages"
+       ]
+      ],
+      [
+       "Limits",
+       [
+        "Android only",
+        "AR needs an image target"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "learned": []
+  },
+  "p32": {
+   "meta": {
+    "role": "Screen design, database, UI and API",
+    "team": "Team of 2",
+    "tools": "Next.js, React, Node.js, Express, PostgreSQL",
+    "status": "In progress"
+   },
+   "problem": [
+    [
+     "p",
+     "P32 is for students and teachers in the software engineering project course. It puts course information, progress reports, exam requests, book checks and the digital portfolio in one system. It keeps document versions, review results and history."
+    ]
+   ],
+   "design": [
+    [
+     "p",
+     "I designed the screens and the user flow for students and teachers."
+    ],
+    [
+     "label",
+     "Student"
+    ],
+    [
+     "flow",
+     [
+      "Sign in",
+      "Choose workspace",
+      "Submit report",
+      "Read advisor feedback",
+      "Send a new version if needed"
+     ]
+    ],
+    [
+     "label",
+     "Teacher (advisor)"
+    ],
+    [
+     "flow",
+     [
+      "Sign in",
+      "Choose workspace",
+      "Open the report",
+      "Send back or approve"
+     ]
+    ],
+    [
+     "p",
+     "Screens shown above: My work and Submit report."
+    ]
+   ],
+   "build": [
+    [
+     "p",
+     "The system uses Next.js, React, Node.js, Express and PostgreSQL. I built it with AI help."
+    ],
+    [
+     "p",
+     "I wrote tests with AI help and checked them myself."
+    ],
+    [
+     "label",
+     "Problems we met and what we did"
+    ],
+    [
+     "p",
+     "The partner team's sign-in and student data were not ready. So I used test students and sample data first."
+    ]
+   ],
+   "result": [
+    [
+     "lists",
+     [
+      [
+       "What works",
+       [
+        "542 backend tests and 160 frontend tests pass on my computer (5 Dec 2026)",
+        "Students send reports, advisors review them, and course managers see only the approved versions",
+        "Sign-in, roles and permissions are on GitHub (branch project-structure)"
+       ]
+      ],
+      [
+       "Limits",
+       [
+        "The project is still in progress",
+        "It is not online yet. I run it on my own computer",
+        "It waits for the partner team's sign-in and real student data",
+        "The GitHub branch has the base, accounts and roles. The full system is only on my computer",
+        "It is not tested with real users yet"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "learned": []
+  },
+  "agent-wallboard": {
+   "meta": {
+    "role": "Screen design in Figma and Agent app UI (with my group)",
+    "team": "Team project",
+    "tools": "Figma",
+    "status": "Class project (limited time)"
+   },
+   "problem": [
+    [
+     "p",
+     "A wallboard has two kinds of users. An Agent sets their own status and reads messages. A Supervisor sees the status of all agents and sends them messages."
+    ]
+   ],
+   "design": [
+    [
+     "p",
+     "The Figma file has separate groups for each role: AGENT and Supervisor. It also has a Prototype group, which is only a rough draft."
+    ],
+    [
+     "p",
+     "The Supervisor screen shows cards with the number of agents in each status, an agent list with a search box, and a panel to send messages with ready-made text."
+    ],
+    [
+     "p",
+     "The Agent screen has a vertical layout. It has buttons to change status (Available, Busy, Break, Offline) and a message box that separates new and read messages."
+    ],
+    [
+     "label",
+     "User flow: Agent"
+    ],
+    [
+     "flow",
+     [
+      "Set status",
+      "Read new messages"
+     ]
+    ],
+    [
+     "label",
+     "User flow: Supervisor"
+    ],
+    [
+     "flow",
+     [
+      "See agents by status",
+      "Search for an agent",
+      "Send a message"
+     ]
+    ]
+   ],
+   "build": [
+    [
+     "p",
+     "The team code is in the team's GitHub repository (see the GitHub button above). It has a backend (Node.js, Express, Socket.io, JWT, MongoDB), a desktop Agent app (Electron, React) and an admin panel (React). The data uses SQLite and MongoDB together."
+    ],
+    [
+     "p",
+     "My group designed the screens in Figma together, and we changed the UI of the Agent app together. We did not use AI on this project."
+    ]
+   ],
+   "result": [
+    [
+     "lists",
+     [
+      [
+       "What works",
+       [
+        "The design covers both roles: Agent and Supervisor",
+        "Code for the backend, desktop Agent app and admin panel is in the repository"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "learned": []
+  }
+ }
+}
