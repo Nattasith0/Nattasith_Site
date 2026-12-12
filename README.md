@@ -32,7 +32,7 @@ Then open http://127.0.0.1:8765/
 | `js/app.js` | Builds the pages from the JSON files, language switch, scroll effects |
 | `content/en.json`, `content/th.json` | All text on the site |
 | `assets/` | Photo, project screenshots, logos |
-| `resume/` | Resume PDF files (no phone number) |
+| `resume/` | Resume PDF files (English and Thai) |
 
 Add `?lang=en` or `?lang=th` to the address to choose a language.
 
