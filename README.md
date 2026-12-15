@@ -8,7 +8,7 @@ My personal portfolio website. I am a third-year Software Engineering student at
 - About me, skills and contact
 - Four projects: MechaAR, P32, SE-NAV and Agent Wallboard
 - English and Thai
-- Resume download in both languages
+- Resume and portfolio in both languages: read them on the page, then download the PDF
 
 ## How I made it
 I made the design choices myself and used AI to help write the code.
@@ -33,6 +33,8 @@ Then open http://127.0.0.1:8765/
 | `content/en.json`, `content/th.json` | All text on the site |
 | `assets/` | Photo, project screenshots, logos |
 | `resume/` | Resume PDF files (English and Thai) |
+| `portfolio/` | Portfolio PDF files (English and Thai) |
+| `assets/docs/` | Page pictures of those PDFs for the preview window. Make them again if a PDF changes |
 
 Add `?lang=en` or `?lang=th` to the address to choose a language.
 

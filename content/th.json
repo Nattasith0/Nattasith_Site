@@ -13,7 +13,8 @@
   "thaiName": "ณัฐสิทธิ์ มะโนชัย",
   "intro": "ผมเป็นนักศึกษาวิศวกรรมซอฟต์แวร์ที่ชอบออกแบบ UI สำหรับเกมและแอป",
   "viewProjects": "ดูผลงาน",
-  "resume": "ดาวน์โหลดเรซูเม่ (PDF)"
+  "resume": "ดูเรซูเม่",
+  "portfolio": "ดู Portfolio"
  },
  "about": {
   "title": "เกี่ยวกับผม",
@@ -216,7 +217,8 @@
   "internship": "มองหาที่ฝึกงาน: มิ.ย. 2570 – มี.ค. 2571",
   "emailLabel": "อีเมล",
   "resumeFile": "resume/Nattasith-Manochai_Resume_TH.pdf",
-  "resume": "ดาวน์โหลดเรซูเม่ (PDF)",
+  "portfolioFile": "portfolio/Nattasith-Manochai_Portfolio_TH.pdf",
+  "resume": "ดูเรซูเม่",
   "email": "nattasithgun@gmail.com",
   "github": "https://github.com/Nattasith0",
   "linkedin": "https://www.linkedin.com/in/gun-nathasit-519492454/"
@@ -224,6 +226,11 @@
  "ui": {
   "skip": "ข้ามไปที่เนื้อหา",
   "langName": "ภาษา",
+  "download": "ดาวน์โหลด PDF",
+  "close": "ปิด",
+  "pageOf": "หน้า {n} จาก {total}",
+  "resumeTitle": "เรซูเม่",
+  "portfolioTitle": "Portfolio",
   "menu": "เมนู",
   "back": "กลับไปหน้าผลงาน",
   "role": "บทบาท",

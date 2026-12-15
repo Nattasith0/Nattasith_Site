@@ -60,7 +60,7 @@ html[lang="th"] .t-head { font-weight: 700; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s ease, box-shadow 0.2s ease; }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: none; }
-.btn svg { width: 20px; height: 20px; flex: none; }
+.btn svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .btn-primary { background: var(--primary); color: var(--on-primary); }
 .btn-primary:hover { background: var(--link); box-shadow: 0 8px 20px rgba(30, 107, 255, 0.3); }
 .btn-outline { background: transparent; color: var(--link); border-color: var(--link); }
@@ -71,6 +71,35 @@ html[lang="th"] .t-head { font-weight: 700; }
 .chip { display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--tint); font-size: 14px; font-weight: 500; }
 .badge { display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: var(--accent-soft); border: 1px solid #f8b4cc; color: #7a0f33; font-size: 14px; font-weight: 600; white-space: nowrap; }
 .pill { display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: var(--tint); color: var(--link); font-size: 14px; font-weight: 600; }
+
+@media (max-width: 600px) {
+  .hero .btns { flex-direction: column; align-self: stretch; }
+}
+
+/* ===== Document preview window ===== */
+html:has(.doc-dialog[open]) { overflow: hidden; }
+.doc-dialog { width: min(880px, calc(100vw - 48px)); height: calc(100vh - 64px); height: calc(100dvh - 64px); max-width: none; max-height: none; padding: 0; border: 0; border-radius: var(--radius-card); background: var(--surface); color: var(--ink); overflow: hidden; }
+.doc-dialog::backdrop { background: rgba(11, 29, 58, 0.6); }
+.doc-window { display: grid; grid-template-columns: auto 1fr auto auto; grid-template-rows: 76px minmax(0, 1fr); grid-template-areas: "title count download close" "pages pages pages pages"; align-items: center; column-gap: 12px; height: 100%; }
+.doc-title { grid-area: title; margin: 0 0 0 24px; font-family: var(--font-body); font-size: 20px; font-weight: 600; line-height: 1.3; }
+.doc-count { grid-area: count; margin: 0; font-size: 14px; color: var(--ink-soft); white-space: nowrap; }
+.doc-download { grid-area: download; }
+.doc-close { grid-area: close; width: 44px; height: 44px; margin-right: 16px; padding: 0; border: 0; border-radius: 50%; background: var(--tint); color: var(--ink); display: grid; place-items: center; cursor: pointer; }
+.doc-close svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.doc-pages { grid-area: pages; align-self: stretch; overflow-y: auto; overscroll-behavior: contain; padding: 20px; background: var(--tint); }
+.doc-pages:focus-visible { outline-offset: -3px; }
+.doc-pages img { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; background: #fff; box-shadow: var(--shadow-card); }
+.doc-pages img + img { margin-top: 20px; }
+@media (max-width: 600px) {
+  .doc-dialog { width: 100%; height: 100vh; height: 100dvh; margin: 0; border-radius: 0; }
+  .doc-window { grid-template-columns: auto 1fr auto; grid-template-rows: 72px minmax(0, 1fr) auto; grid-template-areas: "title count close" "pages pages pages" "download download download"; }
+  .doc-title { margin-left: 16px; font-size: 18px; }
+  .doc-count { font-size: 13px; }
+  .doc-close { margin-right: 12px; }
+  .doc-download { margin: 16px 16px calc(16px + env(safe-area-inset-bottom)); }
+  .doc-pages { padding: 12px; }
+  .doc-pages img + img { margin-top: 14px; }
+}
 
 /* ===== Header ===== */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--bg); }

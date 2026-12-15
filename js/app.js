@@ -6,6 +6,9 @@
   const LANGS = ['en', 'th'];
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // Documents that open in the preview window. The page pictures are in assets/docs/,
+  // made from the PDF files. If a PDF changes, make its pictures again and check these numbers.
+  const DOCS = { resume: { pages: 1, height: 1910 }, portfolio: { pages: 5, height: 1909 } };
 
   const store = {
     get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -28,6 +31,7 @@
     back: '<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>',
     menu: '<line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>',
     x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
     database: '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>',
     box: '<path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>',
     scan: '<path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/>',
@@ -84,7 +88,8 @@
     <p class="hero-intro">${esc(h.intro)}</p>
     <div class="btns">
       <a class="btn btn-primary" href="#projects">${esc(h.viewProjects)}</a>
-      <a class="btn btn-outline" data-resume href="${esc(c.contact.resumeFile)}" download>${icon('download')}${esc(h.resume)}</a>
+      <a class="btn btn-outline" data-resume data-doc="resume" aria-haspopup="dialog" href="${esc(c.contact.resumeFile)}">${icon('eye')}${esc(h.resume)}</a>
+      <a class="btn btn-outline" data-doc="portfolio" aria-haspopup="dialog" href="${esc(c.contact.portfolioFile)}">${icon('eye')}${esc(h.portfolio)}</a>
     </div>
   </div>
   <div class="hero-photo" data-follow><div class="glow" aria-hidden="true"></div>
@@ -156,7 +161,7 @@
     <a class="contact-link" href="mailto:${esc(k.email)}" aria-label="${esc(c.ui.emailAria)}"><span class="ci">${icon('mail')}</span><span><small>${esc(k.emailLabel)}</small><b>${esc(k.email)}</b></span></a>
     <a class="contact-link" href="${esc(k.github)}" target="_blank" rel="noopener" aria-label="${esc(c.ui.githubAria)}"><span class="ci"><img src="assets/logos/github.svg" alt="" width="20" height="20"></span><span><small>GitHub</small><b>${esc(k.github.replace('https://', ''))}</b></span></a>
     <a class="contact-link" href="${esc(k.linkedin)}" target="_blank" rel="noopener" aria-label="${esc(c.ui.linkedinAria)}"><span class="ci">${icon('linkedin')}</span><span><small>LinkedIn</small><b>${esc(k.linkedin.replace('https://www.', '').replace(/\/$/, ''))}</b></span></a>
-    <a class="btn btn-primary" data-resume href="${esc(k.resumeFile)}" download>${icon('download')}${esc(k.resume)}</a>
+    <a class="btn btn-primary" data-resume data-doc="resume" aria-haspopup="dialog" href="${esc(k.resumeFile)}">${icon('eye')}${esc(k.resume)}</a>
   </div>
 </div></div></footer>`;
   }
@@ -233,7 +238,7 @@
     cleanups.push(() => removeEventListener('pointermove', move));
   }
 
-  // Resume button: if the PDF is not uploaded yet, show it as disabled instead of a broken link.
+  // Resume buttons: if the PDF is not uploaded yet, show it as disabled instead of a broken link.
   function checkResume(c) {
     const links = [...document.querySelectorAll('[data-resume]')];
     if (!links.length) return;
@@ -320,6 +325,46 @@
     observers.push(io);
   }
 
+  /* ---------- document preview window ---------- */
+  // Shows the pages of the resume or portfolio first; the visitor downloads the PDF from there.
+  function openDoc(c, kind, opener) {
+    const u = c.ui, doc = DOCS[kind], file = c.contact[`${kind}File`], title = u[`${kind}Title`];
+    const count = (n) => u.pageOf.replace('{n}', n).replace('{total}', doc.pages);
+    const pages = Array.from({ length: doc.pages }, (_, i) =>
+      `<img src="assets/docs/${kind}-${lang}-${i + 1}.jpg" alt="${esc(`${title}, ${count(i + 1)}`)}" width="1350" height="${doc.height}"${i ? ' loading="lazy"' : ''} decoding="async">`).join('');
+    const dlg = document.createElement('dialog');
+    dlg.className = 'doc-dialog';
+    dlg.setAttribute('aria-labelledby', 'doc-title');
+    dlg.innerHTML = `<div class="doc-window">
+  <h2 class="doc-title" id="doc-title">${esc(title)}</h2>
+  <p class="doc-count">${esc(count(1))}</p>
+  <a class="btn btn-primary doc-download" href="${esc(file)}" download>${icon('download')}${esc(u.download)}</a>
+  <button class="doc-close" type="button" aria-label="${esc(u.close)}" autofocus>${icon('x')}</button>
+  <div class="doc-pages" tabindex="0" role="region" aria-label="${esc(title)}">${pages}</div>
+</div>`;
+    const box = dlg.querySelector('.doc-pages'), counter = dlg.querySelector('.doc-count');
+    // The page counter shows the page that covers the middle of the window.
+    box.addEventListener('scroll', () => {
+      const mid = box.getBoundingClientRect().top + box.clientHeight / 2;
+      const n = [...box.children].filter((img) => img.getBoundingClientRect().top <= mid).length;
+      counter.textContent = count(Math.max(1, n));
+    }, { passive: true });
+    dlg.querySelector('.doc-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); }); // click outside the window
+    dlg.addEventListener('close', () => { dlg.remove(); opener.focus({ preventScroll: true }); });
+    document.body.appendChild(dlg);
+    dlg.showModal();
+  }
+
+  function setupDocs(c) {
+    if (typeof HTMLDialogElement !== 'function') return; // old browser: the link opens the PDF
+    document.querySelectorAll('[data-doc]').forEach((a) => a.addEventListener('click', (e) => {
+      if (a.getAttribute('aria-disabled') === 'true' || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      openDoc(c, a.dataset.doc, a);
+    }));
+  }
+
   /* ---------- render ---------- */
   async function render() {
     cleanups.forEach((f) => f()); cleanups = [];
@@ -330,7 +375,7 @@
     const main = PAGE === 'home' ? hero(c) + about(c) + projects(c) + skills(c) : caseStudy(c);
     document.getElementById('app').innerHTML = `${header(c)}<main id="main">${main}</main>${footer(c)}`;
     bind(c);
-    setupReveal(); setupOffscreenPause(); setupFollow(); setupNavSpy(); setupProgress(); checkResume(c);
+    setupReveal(); setupOffscreenPause(); setupFollow(); setupNavSpy(); setupProgress(); setupDocs(c); checkResume(c);
   }
 
   function bind(c) {

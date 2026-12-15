@@ -13,7 +13,8 @@
   "thaiName": "ณัฐสิทธิ์ มะโนชัย",
   "intro": "I'm a Software Engineering student who likes designing UI for games and apps.",
   "viewProjects": "View projects",
-  "resume": "Download resume (PDF)"
+  "resume": "View resume",
+  "portfolio": "View portfolio"
  },
  "about": {
   "title": "About me",
@@ -218,12 +219,18 @@
   "email": "nattasithgun@gmail.com",
   "github": "https://github.com/Nattasith0",
   "resumeFile": "resume/Nattasith-Manochai_Resume.pdf",
-  "resume": "Download resume (PDF)",
+  "portfolioFile": "portfolio/Nattasith-Manochai_Portfolio.pdf",
+  "resume": "View resume",
   "linkedin": "https://www.linkedin.com/in/gun-nathasit-519492454/"
  },
  "ui": {
   "skip": "Skip to content",
   "langName": "Language",
+  "download": "Download PDF",
+  "close": "Close",
+  "pageOf": "Page {n} of {total}",
+  "resumeTitle": "Resume",
+  "portfolioTitle": "Portfolio",
   "menu": "Menu",
   "back": "Back to projects",
   "role": "Role",
