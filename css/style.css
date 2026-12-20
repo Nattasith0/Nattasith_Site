@@ -176,7 +176,7 @@ html[lang="th"] .hero-intro { line-height: 1.8; }
 .projects-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 32px; }
 
 /* ===== Skills ===== */
-.skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.skills-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
 .skill-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; min-height: 280px; }
 .skill-card h3 { font-family: var(--font-head); font-size: 26px; line-height: 1.2; margin-bottom: 18px; }
 html[lang="th"] .skill-card h3 { font-size: 22px; font-weight: 700; }
@@ -280,6 +280,7 @@ html.is-leaving #app { opacity: 0; transition: opacity 0.22s ease; animation: no
 /* ===== Responsive ===== */
 @media (max-width: 1100px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .about-top { gap: 32px; }
   .about-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-cards .card:first-child { grid-column: 1 / -1; }

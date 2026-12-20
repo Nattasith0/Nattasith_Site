@@ -88,9 +88,7 @@
     <p class="hero-intro">${esc(h.intro)}</p>
     <div class="btns">
       <a class="btn btn-primary" href="#projects">${esc(h.viewProjects)}</a>
-      <a class="btn btn-outline" data-resume data-doc="resume" aria-haspopup="dialog" href="${esc(c.contact.resumeFile)}">${icon('eye')}${esc(h.resume)}</a>
-      <a class="btn btn-outline" data-doc="portfolio" aria-haspopup="dialog" href="${esc(c.contact.portfolioFile)}">${icon('eye')}${esc(h.portfolio)}</a>
-    </div>
+      <a class="btn btn-outline" data-resume data-doc="resume" aria-haspopup="dialog" href="${esc(c.contact.resumeFile)}">${icon('eye')}${esc(h.resume)}</a>    </div>
   </div>
   <div class="hero-photo" data-follow><div class="glow" aria-hidden="true"></div>
     <img src="assets/profile/nattasith.jpg" alt="${esc(c.ui.photoAlt)}" width="880" height="924" fetchpriority="high"></div>

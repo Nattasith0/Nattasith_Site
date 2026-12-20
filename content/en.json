@@ -11,14 +11,14 @@
   "label": "Third-year Software Engineering student",
   "name": "Nattasith Manochai",
   "thaiName": "ณัฐสิทธิ์ มะโนชัย",
-  "intro": "I'm a Software Engineering student who likes designing UI for games and apps.",
+  "intro": "I'm a Software Engineering student interested in designing, building and testing web and mobile apps.",
   "viewProjects": "View projects",
   "resume": "View resume",
-  "portfolio": "View portfolio"
+  "portfolio": "View UI/UX portfolio"
  },
  "about": {
   "title": "About me",
-  "bio": "Third-year Software Engineering student interested in UI/UX design for games and apps. I have designed app screens in Figma for my projects, and I enjoy thinking about how users move from page to page. I want to learn more about game UI design from a real game team.",
+  "bio": "Third-year Software Engineering student. I have designed, built and tested web and mobile apps in team projects, and I enjoy thinking about how users move from page to page.",
   "info": {
    "Name": "Nattasith Manochai · ณัฐสิทธิ์ มะโนชัย",
    "City": "Chiang Mai",
@@ -29,7 +29,7 @@
   "looking": {
    "title": "What I'm looking for",
    "heading": "Internship / co-op",
-   "text": "June 2027 – March 2028. I want to work on UI/UX design for games and apps, and learn from a real team."
+   "text": "June 2027 – March 2028. I want to learn how software is made with a real team."
   },
   "education": {
    "title": "Education",
@@ -191,6 +191,14 @@
     ]
    },
    {
+    "name": "Testing",
+    "items": [
+     "Unit testing",
+     "Integration testing",
+     "Debugging"
+    ]
+   },
+   {
     "name": "Game Engine",
     "items": [
      "Unity",
@@ -221,7 +229,7 @@
   "resumeFile": "resume/Nattasith-Manochai_Resume.pdf",
   "portfolioFile": "portfolio/Nattasith-Manochai_Portfolio.pdf",
   "resume": "View resume",
-  "linkedin": "https://www.linkedin.com/in/gun-nathasit-519492454/"
+  "linkedin": "https://www.linkedin.com/in/nathasit-manochai"
  },
  "ui": {
   "skip": "Skip to content",
@@ -230,7 +238,7 @@
   "close": "Close",
   "pageOf": "Page {n} of {total}",
   "resumeTitle": "Resume",
-  "portfolioTitle": "Portfolio",
+  "portfolioTitle": "UI/UX portfolio",
   "menu": "Menu",
   "back": "Back to projects",
   "role": "Role",
@@ -256,9 +264,9 @@
   "tl": "Team of 2",
   "photoAlt": "Photo of Nattasith Manochai in student uniform",
   "pageTitle": "Nattasith Manochai | Software Engineering student",
-  "pageDesc": "Portfolio of Nattasith Manochai, a third-year Software Engineering student who likes UI/UX design for games and apps.",
+  "pageDesc": "Portfolio of Nattasith Manochai, a third-year Software Engineering student interested in designing, building and testing web and mobile apps.",
   "seeAllAria": "GitHub",
-  "linkedinAria": "Open LinkedIn profile gun-nathasit-519492454"
+  "linkedinAria": "Open LinkedIn profile nathasit-manochai"
  },
  "caseStudies": {
   "se-nav": {
@@ -611,7 +619,7 @@
       [
        "What works",
        [
-        "542 backend tests and 160 frontend tests pass on my computer (5 Dec 2026)",
+        "551 backend tests and 208 frontend tests pass on my computer (11 Dec 2026)",
         "Students send reports, advisors review them, and course managers see only the approved versions",
         "Sign-in, roles and permissions are on GitHub (branch project-structure)"
        ]
