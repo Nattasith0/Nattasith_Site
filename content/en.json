@@ -68,7 +68,7 @@
     "id": "mechaar",
     "title": "MechaAR",
     "summary": "An AR app for learning about 8 pieces of engineering equipment.",
-    "role": "Team of 2. I designed the main screens and user flow. I built some parts in Unity with AI help.",
+    "role": "Team of 2. My teammate and I designed the main screens and user flow. I built some parts in Unity with AI help.",
     "tools": [
      "Unity",
      "C#",
@@ -124,12 +124,11 @@
     "id": "se-nav",
     "title": "SE-NAV",
     "summary": "An Android navigation app with walking and driving modes.",
-    "role": "Team of 2. I designed the features and backend API, then built them with AI help.",
+    "role": "Team of 2. I designed rerouting, Thai voice and the backend API, built them with AI help, and tested the app. My teammate designed the screens and camera arrows.",
     "tools": [
      "Flutter",
      "Dart",
      "Python",
-     "Flask",
      "Google Maps",
      "Firebase"
     ],
@@ -195,8 +194,7 @@
     "items": [
      "Unit testing",
      "Integration testing",
-     "Debugging",
-     "Postman"
+     "Postman (basic)"
     ]
    },
    {
@@ -228,7 +226,6 @@
   "email": "nattasithgun@gmail.com",
   "github": "https://github.com/Nattasith0",
   "resumeFile": "resume/Nattasith-Manochai_Resume.pdf",
-  "portfolioFile": "portfolio/Nattasith-Manochai_Portfolio.pdf",
   "resume": "View resume",
   "linkedin": "https://www.linkedin.com/in/nathasit-manochai"
  },
@@ -272,9 +269,9 @@
  "caseStudies": {
   "se-nav": {
    "meta": {
-    "role": "Features, backend API",
+    "role": "Rerouting, Thai voice, backend API, testing",
     "team": "Team of 2",
-    "tools": "Flutter, Dart, Python, Flask, Google Maps, Firebase",
+    "tools": "Flutter, Dart, Python, Google Maps, Firebase",
     "status": "Completed"
    },
    "problem": [
@@ -290,7 +287,7 @@
    "design": [
     [
      "p",
-     "I designed two modes, so each screen fits the way people move."
+     "The app has two modes, so each screen fits the way people move. My teammate designed the screens, the user flow and the camera arrows."
     ],
     [
      "cards",
@@ -330,7 +327,7 @@
    "build": [
     [
      "p",
-     "The app is made in Flutter. The routes service checks each request, then asks Google for the route. I designed the features and the backend API, then built them with AI help."
+     "The app is made in Flutter. The routes service checks each request, then asks Google for the route. I designed rerouting, the Thai voice guidance and the backend API, then built them with AI help."
     ],
     [
      "cards",
@@ -403,14 +400,14 @@
     ],
     [
      "p",
-     "243 Flutter tests and 41 backend tests pass."
+     "243 Flutter tests pass."
     ]
    ],
    "learned": []
   },
   "mechaar": {
    "meta": {
-    "role": "Screen layout, user flow",
+    "role": "Screen layout and user flow (shared), some Unity parts",
     "team": "Team of 2",
     "tools": "Unity, C#, AR Foundation, ARCore",
     "status": "Course project, version 1"
@@ -428,7 +425,7 @@
    "design": [
     [
      "p",
-     "I laid out the main screens and planned two paths for the user: exploring equipment, and the AR scanner."
+     "My teammate and I laid out the main screens and planned two paths for the user: exploring equipment, and the AR scanner."
     ],
     [
      "label",
@@ -547,7 +544,7 @@
   },
   "p32": {
    "meta": {
-    "role": "Screen design, database, UI and API",
+    "role": "Screen design, database, UI, API and tests (with AI help)",
     "team": "Team of 2",
     "tools": "Next.js, React, Node.js, Express, PostgreSQL",
     "status": "In progress"
@@ -609,8 +606,18 @@
      "Problems we met and what we did"
     ],
     [
-     "p",
-     "The partner team's sign-in and student data were not ready. So I used test students and sample data first."
+     "cards",
+     [
+      [
+       "Removed projects still showed",
+       "When a user lost access to a project, it stayed in the list, because \"Load more\" kept the old list. Now the whole list loads again. I tested it again on desktop and at 375 px: 8 checks failed before, now 18 of 18 pass."
+      ],
+      [
+       "Sign-in and student data were not ready",
+       "The partner team's part was not ready, so I used test students and sample data first."
+      ]
+     ],
+     2
     ]
    ],
    "result": [

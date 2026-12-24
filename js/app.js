@@ -8,7 +8,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   // Documents that open in the preview window. The page pictures are in assets/docs/,
   // made from the PDF files. If a PDF changes, make its pictures again and check these numbers.
-  const DOCS = { resume: { pages: 1, height: 1910 }, portfolio: { pages: 5, height: 1909 } };
+  const DOCS = { resume: { pages: 1, height: 1910 } };
 
   const store = {
     get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -324,7 +324,7 @@
   }
 
   /* ---------- document preview window ---------- */
-  // Shows the pages of the resume or portfolio first; the visitor downloads the PDF from there.
+  // Shows the pages of the resume first; the visitor downloads the PDF from there.
   function openDoc(c, kind, opener) {
     const u = c.ui, doc = DOCS[kind], file = c.contact[`${kind}File`], title = u[`${kind}Title`];
     const count = (n) => u.pageOf.replace('{n}', n).replace('{total}', doc.pages);
