@@ -184,8 +184,9 @@
    {
     "name": "Programming",
     "items": [
+     "HTML",
+     "CSS",
      "JavaScript",
-     "Python",
      "SQL"
     ]
    },
@@ -209,7 +210,6 @@
     "name": "Tools",
     "items": [
      "GitHub",
-     "Trello",
      "VS Code",
      "ChatGPT",
      "Claude",

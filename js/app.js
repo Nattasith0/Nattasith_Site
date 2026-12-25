@@ -38,11 +38,12 @@
     chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
     layout: '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>',
     linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',
+    code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
     flow: '<rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/>',
   };
   const icon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${svgPaths[name]}</svg>`;
   const LOGO = { 'Figma': 'figma', 'JavaScript': 'javascript', 'Python': 'python', 'Unity': 'unity', 'GitHub': 'github', 'Trello': 'trello', 'VS Code': 'vscode', 'Claude': 'claude', 'Antigravity': 'antigravity' };
-  const LINE = { 'Screen design': 'layout', 'User flow': 'flow', 'SQL': 'database', 'AR Foundation': 'box', 'ARCore': 'scan', 'ChatGPT': 'chat' };
+  const LINE = { 'HTML': 'code', 'CSS': 'code', 'Screen design': 'layout', 'User flow': 'flow', 'SQL': 'database', 'AR Foundation': 'box', 'ARCore': 'scan', 'ChatGPT': 'chat' };
   const skillIcon = (n) => (LOGO[n] ? `<img src="assets/logos/${LOGO[n]}.svg" alt="" width="22" height="22" loading="lazy">` : icon(LINE[n] || 'box'));
 
   async function load(l) {
