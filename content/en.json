@@ -68,7 +68,7 @@
     "id": "mechaar",
     "title": "MechaAR",
     "summary": "An AR app for learning about 8 pieces of engineering equipment.",
-    "role": "Team of 2. My teammate and I designed the main screens and user flow. I built some parts in Unity with AI help.",
+    "role": "Team of 2. I tested image scanning on an Android phone and built some parts in Unity. My teammate and I designed the main screens and user flow.",
     "tools": [
      "Unity",
      "C#",
@@ -407,7 +407,7 @@
   },
   "mechaar": {
    "meta": {
-    "role": "Screen layout and user flow (shared), some Unity parts",
+    "role": "Screen layout and user flow (shared), some Unity parts, image scan testing",
     "team": "Team of 2",
     "tools": "Unity, C#, AR Foundation, ARCore",
     "status": "Course project, version 1"
@@ -462,7 +462,7 @@
    "build": [
     [
      "p",
-     "The app is made in Unity with C#. I built some parts with AI help."
+     "The app is made in Unity with C#. I built some parts, and tested image scanning on an Android phone to check that the 3D model appeared."
     ],
     [
      "cards",
